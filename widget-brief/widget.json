@@ -1,0 +1,32 @@
+{"harness": "2.0", "platform": "android", 
+ "name": "Today brief",
+ "prompt": "daily briefing: the 3 to 5 things that need me today, from my mail and calendar",
+ "look": {
+  "level": 2,
+  "style": "Due tags",
+  "move": "tag",
+  "idea": "What needs me today and when",
+  "hero": "The run's headline",
+  "archetype": "headline",
+  "palette": "light blue",
+  "type": "Bold headline 20, rows 15 over 15"
+ },
+ "hosts": [
+  "mail.google.com",
+  "calendar.google.com"
+ ],
+ "feed": true,
+ "connector": null,
+ "updates": [
+  {
+   "kind": "routine",
+   "origin": "asked",
+   "words": "daily briefing",
+   "cron": "CRON_TZ=Europe/Madrid 52 6 * * *",
+   "reads": [
+    "Gmail",
+    "Google Calendar"
+   ]
+  }
+ ]
+}

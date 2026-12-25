@@ -1,0 +1,36 @@
+{
+ "harness": "2.0",
+ "platform": "android",
+ "name": "Axolotl prices",
+ "prompt": "axolotl widget price tracking including lowest price per component: PC parts, shops in Spain, euros",
+ "look": {
+  "level": 4,
+  "style": "Six gills",
+  "move": "symbol",
+  "idea": "Which part is near its lowest price",
+  "hero": "The axolotl, a gill for each part",
+  "archetype": "picture",
+  "palette": "lagoon and axolotl pink",
+  "type": "Bold price, rows 15 over 13"
+ },
+ "hosts": [
+  "www.geeknetic.es",
+  "gpuprix.com",
+  "rampricehistory.com",
+  "www.publico.es",
+  "pricespy.es",
+  "www.pccomponentes.com",
+  "www.idealo.es",
+  "www.coolmod.com"
+ ],
+ "feed": true,
+ "connector": null,
+ "updates": [
+  {
+   "kind": "routine",
+   "origin": "inferred",
+   "cron": "CRON_TZ=Europe/Madrid 46 18 * * *",
+   "reads": []
+  }
+ ]
+}
